@@ -1,0 +1,25 @@
+{
+    "name": "vendic/hyva-commerce-page-builder-fix",
+    "description": "Fix hyva commerce admin theme errors for Magento 2 projects that have removed the PageBuilder module.",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "authors": [
+        {
+            "name": "Vendic",
+            "email": "info@vendic.nl"
+        }
+    ],
+    "require": {
+        "php": "~8.3",
+        "magento/framework": "*",
+        "hyva-themes/commerce": "^1.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Vendic\\HyvaCommercePageBuilderFix\\": ""
+        }
+    }
+}
